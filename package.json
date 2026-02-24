@@ -1,0 +1,1 @@
+{"name": "wa-cli", "version": "0.1.0", "description": "CLI Wordle helper", "bin": {"wa": "./wa.js"}, "main": "wa.js", "scripts": {"start": "node wa.js"}, "keywords": ["wordle", "game", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
